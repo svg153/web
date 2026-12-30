@@ -20,3 +20,12 @@ make serve
 ## Deploy
 
 Pushes to `main` automatically deploy via [GitHub Actions](.github/workflows/deploy.yml).
+
+[![CI](https://github.com/svg153/web/actions/workflows/ci.yml/badge.svg)](https://github.com/svg153/web/actions/workflows/ci.yml)
+
+## Architecture
+
+```mermaid
+flowchart LR
+  H[HTML/MD site] --> B[Build] --> P[GitHub Pages]
+```
